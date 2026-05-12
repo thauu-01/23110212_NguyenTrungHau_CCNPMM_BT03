@@ -29,7 +29,7 @@ const RegisterPage = () => {
   return (
     <div style={{ padding: 20 }}>
       <Row justify={"center"} style={{ marginTop: "30px" }}>
-        <Col xs={24} md={16} lg={8}>
+        <Col xs={{ span: 24 }} md={{ span: 16 }} lg={{ span: 8 }}>
           <fieldset style={{
             padding: "15px",
             margin: "5px",

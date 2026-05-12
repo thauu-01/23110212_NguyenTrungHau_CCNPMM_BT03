@@ -1,5 +1,7 @@
 import React, { useContext, useState } from 'react';
-import { UserGroupAddOutlined, HomeOutlined, SettingOutlined } from '@ant-design/icons';
+import UserGroupAddOutlined from '@ant-design/icons/UserGroupAddOutlined';
+import HomeOutlined from '@ant-design/icons/HomeOutlined';
+import SettingOutlined from '@ant-design/icons/SettingOutlined';
 import { Menu } from 'antd';
 import { Link, useNavigate } from 'react-router-dom';
 import { AuthContext } from '../context/auth.context';
